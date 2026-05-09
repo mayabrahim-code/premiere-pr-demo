@@ -1,6 +1,6 @@
 # Première PR Demo
 
-Bienvenu dans ce dépôt de démonstration !
+Bienvenue dans ce dépôt de démonstration !
 
 Ce projet sert à pratiquer le workflow de contribution sur GitHub :
 - Créer une branche
